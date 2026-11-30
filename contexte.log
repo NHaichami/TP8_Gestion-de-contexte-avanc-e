@@ -1,0 +1,11 @@
+2026-11-30 19:16:10,411 - INFO - Ouverture de temp.txt
+2026-11-30 19:16:10,415 - INFO - Fermeture et suppression de temp.txt
+2026-11-30 19:16:10,418 - INFO - Ouverture de temp.txt
+2026-11-30 19:16:10,420 - INFO - Fermeture et suppression de temp.txt
+2026-11-30 19:16:10,433 - INFO - Ouverture de a.txt
+2026-11-30 19:16:10,436 - INFO - Ouverture de b.txt
+2026-11-30 19:16:10,452 - INFO - Ouverture de c.txt
+2026-11-30 19:16:10,466 - INFO - 3 fichier(s) fermé(s)
+2026-11-30 19:16:10,483 - INFO - Ouverture de temp.txt
+2026-11-30 19:16:10,484 - WARNING - Exception ignorée : ValueError : erreur ignorée
+2026-11-30 19:16:10,485 - INFO - Fermeture et suppression de temp.txt
